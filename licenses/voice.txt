@@ -1,0 +1,41 @@
+Okto's voice (hold a key to talk) uses, all on this computer:
+
+- sherpa-onnx and sherpa-onnx-node 2.0.4, by k2-fsa. Apache License 2.0.
+  https://github.com/k2-fsa/sherpa-onnx
+- Shruti-ONNX, Hindi model (hi/sherpa-onnx), by udgamlabs, based on Cactus Whistle. Apache License 2.0
+  (Shruti-ONNX-LICENSE.txt). https://huggingface.co/udgamlabs/Shruti-ONNX
+- Whisper-Hindi2Hinglish-Swift, by Oriserve (int8, converted for sherpa-onnx on the owner's laptop).
+  Apache License 2.0. https://github.com/OriserveAI/Whisper-Hindi2Hinglish
+  Based on Whisper base, by OpenAI. MIT License. https://github.com/openai/whisper
+- Whisper-Hindi2Hinglish-Apex, by Oriserve (converted for whisper.cpp and made smaller on the owner's laptop).
+  Apache License 2.0. https://huggingface.co/Oriserve/Whisper-Hindi2Hinglish-Apex
+  Based on Whisper large-v3-turbo, by OpenAI. MIT License. https://github.com/openai/whisper
+- whisper.cpp and ggml, by Georgi Gerganov and contributors, through whisper.node 1.2.0-rc.3 by mybigday.
+  MIT License. https://github.com/ggml-org/whisper.cpp https://github.com/mybigday/whisper.node
+- ONNX Runtime, by Microsoft (inside sherpa-onnx). MIT License.
+
+"Hey Okto" / "Okto suno" (wake word) also uses:
+
+- onnxruntime-node 1.31.1 (ONNX Runtime), by Microsoft. MIT License.
+  https://github.com/microsoft/onnxruntime
+- openWakeWord's melspectrogram and embedding models (v0.5.1), by David Scripka. Apache License 2.0.
+  The embedding model is based on Google's speech_embedding model (Apache License 2.0).
+  https://github.com/dscripka/openWakeWord
+- Silero VAD v6.3 (is somebody speaking?), by the Silero Team. MIT License.
+  https://github.com/snakers4/silero-vad
+- okto.onnx (not in the installer shared with other people): Okto's own wake model, trained on the owner's laptop with openWakeWord, Piper voices, the
+  owner's own recordings and openWakeWord's ACAV100M features (CC BY-NC-SA 4.0). For personal,
+  non-commercial use only.
+
+Okto's own voice (he answers aloud) uses:
+
+- Supertonic 3, by Supertone Inc., int8 build by k2-fsa, run with sherpa-onnx. The model has the BigScience Open
+  RAIL-M License (Supertonic-3-LICENSE.txt), with rules for what it may not be used for; they also hold for
+  everyone who gets a copy of Oktopet. The speech is made by a computer.
+  https://huggingface.co/Supertone/supertonic-3
+
+Understanding free speech ("Did you mean…") uses:
+
+- multilingual-e5-small, by intfloat (Liang Wang and others). MIT License.
+  https://huggingface.co/intfloat/multilingual-e5-small
+  8-bit ONNX version by Xenova. https://huggingface.co/Xenova/multilingual-e5-small
